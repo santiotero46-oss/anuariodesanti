@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santiago Otero</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/santifoto.png" alt="Santiago Otero" class="foto-perfil" />
+      <h1>Santiago Otero</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Hola soy Santiago Otero, me dicen Santi o Otero. Naci el 29 de junio de 2009 en Bahia Blanca, siendo el mas chico en todos los grados de jardin, primaria y secundaria. Vivo con mis papas y mi hermana, tengo 2 perras. Desde que tengo 5 años practico tenis y tambien hizo basquet algunos años. Soy hincha de River y siempre me gusto saber sobre los paises del mundo (geografía). Hice el jardin en el Puerto Infancia, la primaria en la Escuela Nº34 Jose Manuel Estrada y la secundaria en Ciclo Basico para luego elegir donde estoy hoy, la Escuela Superior de Comercio, en el Bachillerato de Informatica. En mis tiempos libres me gusta mucho escuchar musica, jugar a la play o andar en bici. Es increible como paso tan rapido el tiempo, por eso hay que tratar de disfrutar cada segundo de tu vida en la adolescencia, porque en un chasquido ya podes estar entrando en la etapa de la adultez, y como se dice a veces, Hoy cerramos la etapa más linda para empezar a escribir nuestra propia historia porque el último timbre suena distinto cuando sabés que no volvés al mismo aula.
+        </p>
+      </div>
+      <img src="recursos/fotos/historia1.JPG" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li> Alan Walker </li>
+        <li> Avicii </li>
+        <li> Bad Bunny </li>
+        <li> Quevedo </li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li> Intelestellar </li>
+        <li> La ley de los Audaces </li>
+        <li> Manifiesto </li>
+        <li> Cars </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/ringtones-super-mario-bros.mp3" type="audio/mpeg" />
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria: Ciclo Basico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria superior')">Secundaria: Ciclo Superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Entre al jardin en 2011 y desde chiquito que soy un chico muy tranquilo. Increiblemente conoci a dos Santi y hasta que termino el jardin siempre fuimos muy unidos. Luego tiempo despues nos cruzamos en un partido de Basquet con uno. Y hace 2 años con Santi de la Vega, participamos juntos en un Nacional de Handball en Mendoza representando a Bahia Blanca.  </p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin01.jpg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>En primaria los primeros 2 años fueron de aprendizaje, porque era todo nuevo para mi. Ya despues con el tiempo (Liam, Alem, Lautaro, Santi, Lautaro y yo) nos hicimos buenos amigos y nos juntabamos en nuestras casas a jugar y en Educacion Fisica siempre eramos los mas alborotados. Ya luego el ultimo año no nos pudimos ver mas que por las clases virtuales por la pandemia.    </p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria01.jpg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria - Ciclo Basico</h3>
+    <p>La secundaria arranco con la pandemia, y aunque todo un año no nos pudimos ver entre todos, los dos años restantes formamos un grupo muy unido con los pibes, sobretodo con Santino y Becca, este ultimo elegimos la misma orientacion en 4to. </p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/secundaria01.jpg" alt="Foto Secundaria: Ciclo Basico">
+    </div>
+  </div>
+    <div id="secundaria superior" class="tab-content">
+    <h3>Etapa: Secundaria - Superior de Comercio</h3>
+    <p>Esta etapa es la mas reciente y la que mejores recuerdos me llevo de este paso por el ciclo escolar. Con personas que ya conocia de antes, y otras nuevas, formamos un grupo muy hermoso donde disfrutamos, reimos y nos juntamos tantas veces como pudimos para recordar esta ultima etapa antes de pasar a la siguiente. Culminando esta etapa con el viaje a Bariloche y en visperas de la Cena de egresados y la entrega de diplomas, tratando de disfrutar estos ultimos dias de la secundaria, puedo decir que este viaje que culminara en unos dias lo recordare para toda la vida.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/secundaria01.jpg" alt="Foto Secundaria: Ciclo Superior">
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Este año aprendi a que las utopias imposibles son posibles, lo irremontable no existe.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que disfruten su ultimo año en la que probablemente haya sido la mejor etapa de su vida. Como dijo el Papa Franscisco: "Hagan lio". Y no se lleven ninguna. </p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Voy a extrañar estar en la escuela con mis amigos, jugando, riendo, aprendiendo juntos.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Como te ves en 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>Voy a extrañar estar en la escuela con mis amigos, jugando, riendo, aprendiendo juntos.</p>
+        </div>
+      
+
+        <button class="acordeon-btn">¿Estas satisfecho con la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Voy a extrañar estar en la escuela con mis amigos, jugando, riendo, aprendiendo juntos.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Conseguiste lo que esperabas?</button>
+        <div class="acordeon-contenido">
+          <p>Voy a extrañar estar en la escuela con mis amigos, jugando, riendo, aprendiendo juntos.</p>
+        </div>
+
+        <button class="acordeon-btn">Virtudes del grupo</button>
+        <div class="acordeon-contenido">
+          <p>Voy a extrañar estar en la escuela con mis amigos, jugando, riendo, aprendiendo juntos.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estas orgulloso de tu trayectoria?</button>
+        <div class="acordeon-contenido">
+          <p>Voy a extrañar estar en la escuela con mis amigos, jugando, riendo, aprendiendo juntos.</p>
+        </div>
+    </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
